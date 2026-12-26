@@ -9,7 +9,7 @@ This repository is the project coordination and development entry point. The fir
 - [x] Repository initialized.
 - [x] Official Frappe Docker demo Compose file copied to `docker/pwd.yml`.
 - [x] Codespaces development-container configuration added.
-- [ ] Start the demo stack in GitHub Codespaces and verify all services.
+- [ ] Start the demo stack in GitHub Codespaces and verify all services. (Helper: `bash scripts/start-demo.sh`.)
 - [ ] Verify the ERPNext site can be opened and authenticated.
 - [ ] Record a baseline of the installed Frappe and ERPNext versions.
 - [ ] Evaluate extension development with a small independent Frappe app.
