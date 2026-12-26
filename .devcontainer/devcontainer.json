@@ -8,7 +8,7 @@
   "portsAttributes": {
     "8080": {
       "label": "ERPNext demo",
-      "on מח": "notify"
+      "onAutoForward": "notify"
     }
   },
   "postCreateCommand": "docker --version && docker compose version",
